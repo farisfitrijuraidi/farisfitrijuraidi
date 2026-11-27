@@ -1,23 +1,31 @@
 # Hi, I'm Faris 👋
 
-I am a Web Developer with a Master of Computer Science and a background in engineering. I build accessible, responsive web applications using JavaScript and React, with a strong academic foundation in web security.
+I am a Master of Computer Science graduate with a foundation in web development, web security research, and engineering operations. I build web applications with JavaScript and React, and I am actively developing hands-on defensive cybersecurity fundamentals for entry-level Cybersecurity / SOC Analyst roles.
 
 ---
 
-### 🛠️ Technical Stack
+### 🛠️ Technical Skills
 
-- **Front-End:** JavaScript (ES6+), React, React Router, HTML5, CSS3
-- **Back-End & Databases:** Node.js, Express, SQL, MongoDB, RESTful APIs
-- **Security Knowledge:** OWASP Top 10, XSS, NoSQL Injection, Broken Access Control (IDOR)
-- **Developer Tools:** Git, GitHub, Vite, Vitest, Linux CLI, Bash, Vercel
+- **Security Fundamentals:** OWASP Top 10, XSS, SQLi, NoSQL Injection, Broken Access Control (IDOR), SIEM & Log Analysis Basics, UFW Firewall
+- **Networking & Analysis:** TCP/IP & OSI Models, Common Ports & Protocols, Wireshark, tcpdump, Nmap (Basics)
+- **Systems & Scripting:** Linux CLI, Bash Scripting (Basics), Windows CMD & PowerShell (Basics), SQL
+- **Web Development & Tools:** JavaScript (ES6+), React, Node.js, Express, MongoDB, HTML5, CSS3, Git, GitHub, Vite, Vitest
+
+---
+
+### 🛡️ Hands-On Cybersecurity Labs (TryHackMe — In Progress)
+
+- Practicing networking fundamentals (TCP/IP, OSI), packet analysis with **Wireshark** and **tcpdump**, and basic host/service discovery with **Nmap**.
+- Reviewing Linux system logs (`/var/log`), web access logs, and Windows Security Event IDs (`4624`, `4625`, `4720`) to recognize authentication and operational events.
+- Exploring OWASP Top 10 web vulnerability concepts (SQLi, XSS, LFI, SSRF) and practicing Linux/PowerShell CLI fundamentals.
 
 ---
 
 ### 🚀 Highlighted Projects
 
-- **[Interactive Web Security Platform](https://github.com/farisfitrijuraidi/my-security-project):** An educational MERN-stack platform built for my master's thesis, demonstrating practical exploits and mitigations for core OWASP Top 10 vulnerabilities.
-- **[Battleship Web Game](https://github.com/farisfitrijuraidi/battleship):** A full-featured Battleship game with an independent game engine separated from the React user interface, featuring automated opponent logic and comprehensive unit testing with Vitest.
-- **[Weather Forecast Application](https://github.com/farisfitrijuraidi/weather-app):** A responsive weather application that fetches real-time data from third-party RESTful APIs using asynchronous JavaScript.
+- **[Interactive Web Security Platform (Master's Thesis)](https://github.com/farisfitrijuraidi/my-security-project):** An educational MERN-stack platform featuring hands-on Red Team (exploitation) and Blue Team (mitigation) labs for IDOR, NoSQL Injection, and Stored XSS.
+- **[Battleship Web Game](https://github.com/farisfitrijuraidi/battleship):** A full-featured Battleship game with an independent game engine separated from the React UI, automated opponent logic, and unit testing with Vitest.
+- **[Weather Forecast Application](https://github.com/farisfitrijuraidi/weather-app):** A responsive web application that retrieves and displays real-time weather data from a REST API using asynchronous JavaScript.
 
 ---
 
@@ -25,18 +33,3 @@ I am a Web Developer with a Master of Computer Science and a background in engin
 
 - **LinkedIn:** [linkedin.com/in/farisfitrijuraidi](https://www.linkedin.com/in/farisfitrijuraidi)
 - **Email:** farisfitrijuraidi@gmail.com
-
-<!--
-**farisfitrijuraidi/farisfitrijuraidi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
