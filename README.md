@@ -1,6 +1,6 @@
 # Hi, I'm Faris 👋
 
-I am a Web Developer with a Master of Computer Science (CGPA 4.0) and an engineering background. I build responsive front-end applications with JavaScript and React, and full-stack web apps using Node.js, Express, PostgreSQL, and MongoDB. I also have an academic foundation in web application security, which helps me build with secure coding practices in mind.
+I am a Web Developer with a Master of Computer Science (CGPA 4.0) and an engineering background. I build full-stack web applications, combining responsive JavaScript and React interfaces with Node.js, Express, PostgreSQL, and MongoDB back ends. I also have an academic foundation in web application security, which helps me build with secure coding practices in mind.
 
 ---
 
