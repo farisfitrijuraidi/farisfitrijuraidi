@@ -1,31 +1,24 @@
 # Hi, I'm Faris 👋
 
-I am a Master of Computer Science graduate with a foundation in web development, web security research, and engineering operations. I build web applications with JavaScript and React, and I am actively developing hands-on defensive cybersecurity fundamentals for entry-level Cybersecurity / SOC Analyst roles.
+I am a Web Developer with a Master of Computer Science (CGPA 4.0) and an engineering background. I build responsive front-end applications with JavaScript and React, and full-stack web apps using Node.js, Express, PostgreSQL, and MongoDB. I also have an academic foundation in web application security, which helps me build with secure coding practices in mind.
 
 ---
 
-### 🛠️ Technical Skills
+### 🛠️ Technical Stack
 
-- **Security Fundamentals:** OWASP Top 10, XSS, SQLi, NoSQL Injection, Broken Access Control (IDOR), SIEM & Log Analysis Basics, UFW Firewall
-- **Networking & Analysis:** TCP/IP & OSI Models, Common Ports & Protocols, Wireshark, tcpdump, Nmap (Basics)
-- **Systems & Scripting:** Linux CLI, Bash Scripting (Basics), Windows CMD & PowerShell (Basics), SQL
-- **Web Development & Tools:** JavaScript (ES6+), React, Node.js, Express, MongoDB, HTML5, CSS3, Git, GitHub, Vite, Vitest
-
----
-
-### 🛡️ Hands-On Cybersecurity Labs (TryHackMe — In Progress)
-
-- Practicing networking fundamentals (TCP/IP, OSI), packet analysis with **Wireshark** and **tcpdump**, and basic host/service discovery with **Nmap**.
-- Reviewing Linux system logs (`/var/log`), web access logs, and Windows Security Event IDs (`4624`, `4625`, `4720`) to recognize authentication and operational events.
-- Exploring OWASP Top 10 web vulnerability concepts (SQLi, XSS, LFI, SSRF) and practicing Linux/PowerShell CLI fundamentals.
+- **Front-End:** JavaScript (ES6+), React, React Router, HTML5, CSS3, EJS
+- **Back-End & Databases:** Node.js, Express, PostgreSQL, MongoDB, SQL, RESTful APIs
+- **Developer Tools & Deployment:** Git, GitHub, Vite, Vitest, Linux CLI, Bash, Vercel, Render
+- **Security Fundamentals (Minor):** OWASP Top 10, XSS, SQL/NoSQL Injection, Broken Access Control (IDOR), Input Validation, Basic Networking & Log Analysis
 
 ---
 
 ### 🚀 Highlighted Projects
 
-- **[Interactive Web Security Platform (Master's Thesis)](https://github.com/farisfitrijuraidi/my-security-project):** An educational MERN-stack platform featuring hands-on Red Team (exploitation) and Blue Team (mitigation) labs for IDOR, NoSQL Injection, and Stored XSS.
-- **[Battleship Web Game](https://github.com/farisfitrijuraidi/battleship):** A full-featured Battleship game with an independent game engine separated from the React UI, automated opponent logic, and unit testing with Vitest.
-- **[Weather Forecast Application](https://github.com/farisfitrijuraidi/weather-app):** A responsive web application that retrieves and displays real-time weather data from a REST API using asynchronous JavaScript.
+- **[Interactive Web Security Platform (Master's Thesis)](https://github.com/farisfitrijuraidi/my-security-project):** A full-stack MERN platform built for my master's dissertation, teaching novice developers how to detect and fix core OWASP vulnerabilities (IDOR, NoSQL Injection, and Stored XSS).
+- **[Mini Message Board](https://github.com/farisfitrijuraidi/mini-message-board)** ([Live Demo](https://messages.farisfitri.tech/)): A full-stack web application built with Node.js, Express, EJS, and PostgreSQL (Neon), featuring server-side input validation with `express-validator`.
+- **[Battleship Web Game](https://github.com/farisfitrijuraidi/battleship)** ([Live Demo](https://battleship-top-project.vercel.app/)): A React Battleship game with an independent game engine separated from the UI, automated opponent logic, and unit testing with Vitest.
+- **[Weather Forecast Application](https://github.com/farisfitrijuraidi/weather-app)** ([Live Demo](https://farisfitrijuraidi.github.io/weather-app/)): A responsive web app that retrieves and displays real-time weather data from an external REST API using asynchronous JavaScript.
 
 ---
 
